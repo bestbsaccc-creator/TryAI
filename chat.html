@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TryAI - Chat</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f9ff;
+    color: #17233f;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #e8edfa;
+}
+
+.logo {
+    color: #5268ed;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8992a5;
+    margin-bottom: 30px;
+}
+
+.chat-box {
+    background: white;
+    border: 1px solid #e7eaf5;
+    border-radius: 15px;
+    min-height: 350px;
+    padding: 20px;
+}
+
+.message {
+    background: #eef1ff;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #dce2f2;
+    border-radius: 10px;
+    outline: none;
+}
+
+button {
+    background: #5268ed;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #5268ed;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TryAI.</div>
+</header>
+
+<div class="container">
+
+    <h1>Suni intellekt</h1>
+    <p class="subtitle">Your personal AI assistant</p>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message">
+            Salam! TryAi xos geldin. Sene nece komek ede bilerem?
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Menden istediyini sorus..."
+        >
+
+        <button onclick="sendMessage()">
+            Gonder
+        </button>
+    </div>
+
+    <a href="index.html" class="back">
+        ← Evvelki Menyuya Qayit
+    </a>
+
+</div>
+
+<script>
+let input = document.getElementById("userInput");
+let chatBox = document.getElementById("chatBox");
+
+function sendMessage() {
+    let message = input.value.trim();
+
+    if (message === "") return;
+
+    chatBox.innerHTML += `
+        <div class="user-message">
+            <b>Sən:</b> ${message}
+        </div>
+        <div class="ai-message">
+            <b>TryAI:</b> Salam! Mesajını aldım. Hazırda AI bağlantısı qurulmayıb.
+        </div>
+    `;
+
+    input.value = "";
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+</script>
+
+</body>
+</html>

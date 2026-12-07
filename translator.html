@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TryAI - Translator</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f7f9ff;
+    color: #17233f;
+}
+
+header {
+    padding: 20px 8%;
+    background: white;
+    border-bottom: 1px solid #e8edfa;
+}
+
+.logo {
+    color: #5268ed;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 750px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8992a5;
+    margin-bottom: 30px;
+}
+
+.translator {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e7eaf5;
+}
+
+select, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce2f2;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #5268ed;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#result {
+    background: #eef1ff;
+    padding: 15px;
+    border-radius: 10px;
+    min-height: 55px;
+    overflow-wrap: anywhere;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #5268ed;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TryAI.</div>
+</header>
+
+<div class="container">
+
+    <h1>AI Translator</h1>
+    <p class="subtitle">Translate text between languages</p>
+
+    <div class="translator">
+
+        <select id="language">
+            <option value="English">English</option>
+            <option value="Azerbaijani">Azerbaijani</option>
+            <option value="Turkish">Turkish</option>
+            <option value="Russian">Russian</option>
+            <option value="German">German</option>
+            <option value="French">French</option>
+        </select>
+
+        <textarea id="text"
+        placeholder="Enter your text here..."></textarea>
+
+        <button onclick="translateText()">
+            Translate
+        </button>
+
+        <h3>Translation result:</h3>
+
+        <div id="result">
+            Your translation will appear here.
+        </div>
+
+    </div>
+
+    <a href="index.html" class="back">
+        ← Back to Home
+    </a>
+
+</div>
+
+<script>
+function translateText() {
+
+    let text = document.getElementById("text").value.trim();
+    let language = document.getElementById("language").value;
+    let result = document.getElementById("result");
+
+    if (text === "") {
+        result.textContent = "Please enter some text.";
+        return;
+    }
+
+    result.textContent =
+        "Translation to " + language +
+        " will be available after AI connection.";
+}
+</script>
+
+</body>
+</html>

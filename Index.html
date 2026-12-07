@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TryAI - Your AI Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f7f9ff;
+            color: #17233f;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: white;
+            border-bottom: 1px solid #e8edfa;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #5268ed;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px 55px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #5268ed;
+        }
+
+        .hero p {
+            color: #69758c;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .tools {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px 20px 80px;
+        }
+
+        .tool-card {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #e7eaf5;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px #dce3ff;
+        }
+
+        .tool-card h2 {
+            margin-bottom: 12px;
+            color: #334bc8;
+        }
+
+        .tool-card p {
+            color: #778198;
+            margin-bottom: 22px;
+            line-height: 1.5;
+        }
+
+        .tool-card button {
+            background: #5268ed;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 9px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8992a5;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">TryAI.</div>
+    </header>
+
+    <section class="hero">
+        <h1>Discover the power of <span>AI</span></h1>
+        <p>Your smart assistant for chatting and translation.<br>
+        Simple, fast and useful.</p>
+    </section>
+
+    <section class="tools">
+
+        <div class="tool-card">
+            <h2>AI Chat</h2>
+            <p>Ask questions and get intelligent answers.</p>
+            <button onclick="location.href='chat.html'">
+               Try Chat
+            </button>
+          
+        </div>
+
+        <div class="tool-card">
+            <h2>AI Translator</h2>
+            <p>Translate text between different languages.</p>
+          <button onclick="location.href='translator.html'">
+    Translate
+          </button>
+          
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 TryAI. All rights reserved.
+    </footer>
+
+</body>
+</html>
