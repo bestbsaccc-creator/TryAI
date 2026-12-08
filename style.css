@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 4px;
+}
+
+header h1 span {
+    color: #00e5a0;
+}
+
+header p {
+    color: #8190a8;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #111a2b;
+    border: 1px solid #24344c;
+    border-radius: 18px;
+    padding: 28px 22px;
+    box-shadow: 0 0 30px #00e5a010;
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 25px;
+}
+
+.description {
+    color: #8999b1;
+    font-size: 13px;
+    margin: 12px 0 25px;
+}
+
+.input-area {
+    display: flex;
+    gap: 7px;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 15px 10px;
+    background: #080d18;
+    border: 1px solid #30415b;
+    border-radius: 9px;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #00e5a0;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.show {
+    background: #26354c;
+    color: white;
+    padding: 0 10px;
+    font-size: 11px;
+}
+
+.check-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    background: #00e5a0;
+    color: #07131a;
+    font-size: 14px;
+}
+
+.check-btn:active {
+    opacity: 0.8;
+}
+
+.strength {
+    height: 8px;
+    background: #26354c;
+    border-radius: 10px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    width: 0%;
+    background: #00e5a0;
+    transition: 0.3s;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 19px;
+}
+
+#message {
+    color: #9aabc1;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.tips {
+    background: #0b1321;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.tips h3 {
+    color: #00e5a0;
+    margin-bottom: 13px;
+    font-size: 15px;
+}
+
+.tips p {
+    color: #a8b5c8;
+    font-size: 13px;
+    margin: 9px 0;
+}
+
+footer {
+    color: #53627a;
+    font-size: 10px;
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
